@@ -1,0 +1,32 @@
+---
+title: Limestone in Bloomington
+nav: Limestone
+---
+
+## Monroe County's Stone Industry
+
+For generations, the quarries and cutting mills of Monroe and Lawrence counties have supplied what became known as "The Nation's Building Stone." Geologists call the deposit Salem limestone, and its uniform, fine-grained texture made it prized across the country because stonecutters could saw and carve it in any direction without splitting along natural layers. As rail lines reached southern Indiana in the late nineteenth century, local quarries and finishing shops grew into major centers of skilled stonecraft, sending architectural blocks and hand-carved stonework to civic buildings, capitols, and campuses nationwide.
+
+{% include feature/image.html objectid="dugan_012" width="50" float="right" %}
+
+Across Harold Dugan Elgar's lifetime, that industrial skill remained deeply rooted in Bloomington's mills and workshops. Working with pneumatic chisels and hand tools, carvers turned massive blocks of local stone into detailed architectural elements and public monuments—from intricate column capitals in southern Indiana stone mills to finished community landmarks like the *Bicentennial Eagle* outside Bloomington's Elks Lodge.
+
+{% include feature/image.html objectid="dugan_033" width="50" float="right" %}
+
+## Town, Gown, and *Breaking Away*
+
+In Bloomington, Indiana limestone also shaped the boundary between the town and Indiana University. Starting in the 1880s, IU constructed nearly its entire core campus out of local limestone, creating an iconic architectural landscape built by local quarry workers and cutters. Yet for many working-class stone families, those campus buildings felt worlds away—a tension famously captured in the 1979 Bloomington-filmed movie *Breaking Away*, when Dave's father reflects on his years as a stonecutter:
+
+> "I was young, slim and strong and damn proud of my work…and the buildings went up…and when they were finished…damnest thing happened…It was like the buildings were too good for us. Nobody told us that. But we just felt uncomfortable."
+
+Because the film centered on Bloomington, IU, and the town's limestone culture, the filmmakers asked Elgar—one of Monroe County's best-known stone sculptors—to appear as himself, a moment documented in local newspaper coverage of the production.
+
+{% include feature/image.html objectid="dugan_004" width="50" float="right" %}
+
+---
+
+### Sources
+
+* Indiana Limestone Institute of America. "The Rise of Indiana (Salem) Limestone." Accessed December 2026. https://indianalimestone.org/origins/the-rise-of-indiana-salem-limestone/
+* Sturgeon, Polly, Brian Keith, and Kristen Wilkins. "Indiana's Limestone Campus: A Guide to the Limestone Architecture of Indiana University Bloomington." Indiana Geological and Water Survey, March 7, 2025. https://storymaps.arcgis.com/stories/0bff215b5b434f18b859e58868fe1abb/
+* Tesich, Steve. *Breaking Away* (1979), excerpted in "Breaking Away: Like a Rock." *Screenwriting from Iowa*, December 3, 2014. https://screenwritingfromiowa.wordpress.com/2014/12/03/breaking-away-like-a-rock/
