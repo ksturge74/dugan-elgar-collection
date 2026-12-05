@@ -1,4 +1,5 @@
 ---
+layout: page
 title: Limestone in Bloomington
 nav: Limestone
 ---
