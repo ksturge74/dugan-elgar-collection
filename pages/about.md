@@ -1,10 +1,10 @@
 ---
-title: About
+title: Collection & Technical Notes
 layout: about
 permalink: /about.html
 ---
 
-# About This Collection
+# Collection & Technical Notes
 
 This collection was created to document the life and works of my great-uncle, Harold “Dugan” Elgar, a limestone sculptor from Bloomington, Indiana. Built from family and local records, the collection spans the years 1926 to 2003.
 
@@ -20,7 +20,7 @@ Within this collection, visitors will find:
 
 These items come from personal family collections and local public art installations. They can be viewed by [subject]({{ '/subjects.html' | relative_url }}), by date (using the [timeline]({{ '/timeline.html' | relative_url }})), or by location (using the [map]({{ '/map.html' | relative_url }})), and all compound objects can be viewed together by clicking on the parent object.
 
-## Metadata and Technical Notes
+## Metadata Standards
 
 This collection utilizes the Dublin Core Metadata Element Set (DCMES) and the CollectionBuilder-GH Data Schema. It also relies on the following controlled vocabularies and standards: RightsStatements.org, Library of Congress and Getty Art & Architecture Thesaurus (AAT) topical and genre terms, DCMI Type Vocabulary and IANA Media Types, ISO 8601 Date Standard, ISO 639 Language Codes, and WGS 84 Geographic Coordinates. For more information, please visit this collection’s [Metadata Application Profile](https://github.com/ksturge74/dugan-elgar-collection/blob/main/docs/dugan-elgar-map.pdf).
 
