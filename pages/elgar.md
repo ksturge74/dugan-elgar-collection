@@ -28,7 +28,7 @@ Bloomington (and Southern Indiana in general) had many active limestone quarries
 {% include feature/image.html objectid="dugan_046" caption="Illustration from Navy cruisebook." %}
 </div>
 
-First, however, his life—like so many others—got derailed by WWII. He joined the Navy in 1943 and served in the Seabees (25th Naval Construction Battalion) until 1946. Stationed in Guam, he worked as an engineer, and yet he still found time for artistic pursuits.
+First, however, his life—like so many others—got derailed by WWII. He joined the Navy in 1943 and served in the Seabees (25th Naval Construction Battalion) until 1946. Stationed on Guam as a carpenter's mate, he still found time for artistic pursuits.
 
 ## Post-War Sculpture and *Breaking Away*
 
