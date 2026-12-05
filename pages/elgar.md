@@ -10,7 +10,7 @@ permalink: /elgar.html
 {% include feature/image.html objectid="dugan_010" caption="Me, Kelly Sturgeon, sitting on one of his sculptures at my grandmother's house." %}
 </div>
 
-For the first ten years of my life, Harold “Dugan” Elgar occupied an important place in my father’s side of the family. He was my grandfather Bill Nicely’s uncle, and everyone called him “Uncle Dugan.” My memories of him include that he had a koi pond he was proud of, loved Japanese art, and rode in every Fourth of July parade for the Shriners. I remember him as a very happy man who loved his wife dearly and thought the world of my grandparents.
+For the first ten years of my life, Harold “Dugan” Elgar occupied an important place in my father’s side of the family. He was my grandfather Bill Nicely’s uncle, and everyone called him “Uncle Dugan.” I remember him having a koi pond he was proud of, loving Japanese art, and riding in every Fourth of July parade for the Shriners. I remember him as a very happy man who loved his wife dearly and thought the world of my grandparents.
 
 ## Early Life and Stone Carving Roots
 
@@ -18,9 +18,9 @@ For the first ten years of my life, Harold “Dugan” Elgar occupied an importa
 {% include feature/image.html objectid="dugan_016" %}
 </div>
 
-Born in Bloomington, Indiana in 1910, Dugan attended a special vocational program through Bloomington High School to study stone carving as a teenager. My grandmother, Patricia Nicely, saved a photograph of some of the students she found in an old periodical. But, unfortunately, I have no way of knowing which one is Dugan (she passed away in 2009).
+Born in Bloomington, Indiana, in 1910, Dugan attended a special vocational program through Bloomington High School to study stone carving as a teenager. My grandmother, Patricia Nicely, saved a photograph of some of the students she found in an old periodical. But, unfortunately, I have no way of knowing which one Dugan is since she passed away in 2009.
 
-Bloomington (and Southern Indiana in general) had many active limestone quarries at the time, so stone carving would have been an appealing trade for many young boys. But because he had a passion and a talent for art, Dugan took those skills in an upward direction and decided to become a sculptor.
+Bloomington (and Southern Indiana in general) had many active limestone quarries at the time, so stone carving would have been an appealing trade for many young boys. But because he had a passion for and a talent for art, Dugan took those skills in an upward direction and decided to become a sculptor.
 
 ## World War II Service in the Seabees
 
@@ -50,7 +50,7 @@ Although he never achieved national fame as a sculptor, his works can be found i
 {% include feature/image.html objectid="dugan_026" %}
 </div>
 
-With the exception of having a role in a famous Hollywood movie, however, the legacy Dugan leaves behind mirrors that of many of his peers. His works, overall, are not well known by the wider public. Hundreds of people probably pass by the *Red, Blonde, Black and Olive* monument at Miller-Showers Park between Walnut Street and College Avenue every single day without even knowing who carved it.
+Aside from appearing in a famous Hollywood movie, the legacy Dugan left behind looks a lot like that of many of his peers. His works, overall, are not well known by the wider public. Hundreds of people probably pass by the *Red, Blonde, Black and Olive* monument at Miller-Showers Park between Walnut Street and College Avenue every single day without even knowing who carved it.
 
 From start to finish, therefore, we can look at his life as an example of what it would have been like to live as a limestone sculptor and artist during the height of the limestone industry in Southern Indiana. He may have never achieved fame, but he left many works behind, which both researchers in Indiana history and burgeoning artists alike can study for years to come. He served his country during WWII, and he was an active member of the Bloomington Elks Lodge, the Masonic Lodge of Bloomington, the Scottish Rite of Indianapolis, the Murat Shrine of Indianapolis, the Stone Belt Shrine Club, and the Shrine Clown Unit.
 
