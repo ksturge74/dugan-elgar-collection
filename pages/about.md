@@ -39,16 +39,17 @@ Physical and born-digital items in this collection were prepared according to so
 Materials in the Harold Dugan Elgar Collection are provided for educational, scholarly, and personal research purposes only.
 
 - **Family Materials:** Photographs, correspondence, and personal documents from the family archive remain the copyright of the family of Harold Dugan Elgar, unless otherwise noted.
-- **Public Artworks & Third-Party Materials:** Photographs of public sculptures, historical newspaper clippings, and other third-party materials are included under Fair Use (17 U.S.C. § 107) for non-commercial educational use.
-
-Visitors may view, download, or reproduce items from this digital collection strictly for non-commercial, educational, or research purposes, provided they give clear credit to the Harold Dugan Elgar Collection and the appropriate copyright holder. Commercial use, redistribution, or publication without prior permission from the rights holder is prohibited. If you are a rights holder and have questions or concerns about an item in this collection, please contact the site curator at [ksturge@iu.edu](mailto:ksturge@iu.edu).
+- **Public Artworks:** The copyright status of Elgar's public sculptures has not been determined. Photographs of these works are marked with a "Copyright Undetermined" statement from RightsStatements.org in their item records, as are other items whose rights could not be confirmed.
+- **Newspaper and Film Materials:** Newspaper clippings and film stills still under copyright are included under Fair Use (17 U.S.C. § 107) for non-commercial educational use.
+- **Public Domain Materials:** Items whose U.S. copyright has expired, and U.S. Navy publications, are marked as being in the public domain in the United States.
+- **Use and Permissions:** Visitors may view, download, or reproduce items from this digital collection strictly for non-commercial, educational, or research purposes, provided they give clear credit to the Harold Dugan Elgar Collection and the appropriate copyright holder. Commercial use, redistribution, or publication without prior permission from the rights holder is prohibited. If you are a rights holder and have questions or concerns about an item in this collection, please contact the site curator at [ksturge@iu.edu](mailto:ksturge@iu.edu).
 
 ### How to Cite Items
 
 When citing items from this collection, please include the item title, creator (if known), date, the collection title, and the direct URL.
 
 > **Example Citation:**  
-> "The Pieta" (photograph of sculpture by Harold Dugan Elgar), photographed by Kelly Sturgeon, 2026. Harold Dugan Elgar Collection, `https://ksturge74.github.io/dugan-elgar-collection/` (accessed [Date]).
+> "The Pieta" (photograph of sculpture by Harold Dugan Elgar), photographed by Kelly Sturgeon, 2026. Harold Dugan Elgar Collection, `https://ksturge74.github.io/dugan-elgar-collection/` (accessed December 8, 2026).
 
 ## Credits and Contact
 
