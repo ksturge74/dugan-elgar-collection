@@ -30,7 +30,7 @@ Family materials were scanned as uncompressed TIFF masters, with JPEG derivative
 
 ## Rights
 
-Materials are shared for educational, scholarly, and personal research use. Family materials remain under family copyright. Public artworks and third-party materials are used under fair use for non-commercial educational purposes. For some items, the copyright status has not yet been determined; these are marked with a Copyright Undetermined or Copyright Not Evaluated statement in their item records. See the [Rights & Citations](https://ksturge74.github.io/dugan-elgar-collection/about.html) section of the site for details and contact information.
+Materials are shared for educational, scholarly, and personal research use. Family materials remain under family copyright. The copyright status of Elgar's public sculptures, and of some other items, has not been determined; these are marked with a Copyright Undetermined statement in their item records. Newspaper clippings and film stills still under copyright are included under fair use for non-commercial educational purposes. Items whose U.S. copyright has expired, and U.S. Navy publications, are marked as public domain in the United States. See the [Rights & Citations](https://ksturge74.github.io/dugan-elgar-collection/about.html) section of the site for details and contact information.
 
 ## Credits
 
