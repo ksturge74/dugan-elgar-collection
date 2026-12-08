@@ -10,7 +10,7 @@ The collection brings together photographs, correspondence, ephemera, and newspa
 
 Materials come from family archives, from photographs of public artworks still standing in and around Bloomington, and from public repositories.
 
-- **27 objects** (16 single images and 11 compound objects), made up of 52 files
+- **27 objects** (16 single images and 11 compound objects)
 - Browse by subject, location, map, and timeline
 - Interpretive pages on Elgar's life and on Bloomington's limestone industry
 
@@ -18,7 +18,7 @@ Materials come from family archives, from photographs of public artworks still s
 
 - Custom interpretive pages: *Harold Dugan Elgar*, *Limestone in Bloomington*, and *Collection & Technical Notes*
 - TimelineJS timeline on the home page
-- Custom typography (Lora and Source Sans 3) and styling
+- Custom font (Lora and Source Sans 3) and styling
 - Interactive map, subject and location word clouds
 - Downloadable collection data (CSV, JSON, GeoJSON)
 
